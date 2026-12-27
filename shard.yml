@@ -1,0 +1,10 @@
+name: ara4799
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Stage Atlas — trilingual catalog of the 99 ARA 47xx Theatre, Stage & Performance agents with search and theme/role filters (ARA 4799, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4799:
+    main: src/main.cr
